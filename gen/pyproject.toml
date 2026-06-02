@@ -1,0 +1,13 @@
+[project]
+name = "ttmul-gen"
+version = "0.1.0"
+description = "Amaranth generator for the ttmul Tiny Tapeout balanced-ternary multiplier"
+requires-python = ">=3.11"
+# Pinned to the same Amaranth main commit the design was developed and
+# verified against, so regenerated Verilog is reproducible.
+dependencies = [
+    "amaranth @ git+https://github.com/amaranth-lang/amaranth@0470cc99130de7c3cb0f40d1564de71b7f969195",
+]
+
+[tool.uv]
+package = false

@@ -216,3 +216,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Tiny Tapeout / cocotb
+test/sim_build/
+test/*.vcd
+test/results.xml
+test/__pycache__/
+runs/
